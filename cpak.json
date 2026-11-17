@@ -4,7 +4,7 @@
   "name": "Claude",
   "description": "Use Claude, Claude Code and local desktop features from one application.",
   "version": "1.52386.6",
-  "image": "ghcr.io/containerpak/claude-desktop@sha256:cea2c1c8e0dbbfd07cc7d86ab6e3b2d0cd71057391eb7455d215bd4551085715",
+  "image": "ghcr.io/containerpak/claude-desktop@sha256:941ddfad8774ec504fed154b95330652f14bf3caf5e0e39ae31e37e3004acbbd",
   "runtime_sources": [
     {
       "name": "claude-desktop_1.52386.6_amd64.deb",
